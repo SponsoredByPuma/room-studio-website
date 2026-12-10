@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Scanne deine Räume mit dem iPhone. Gestalte sie auf dem Mac. Entdecke Room Studio in einer interaktiven 3D-Wohnung."
+    />
+    <meta name="theme-color" content="#f7f7f2" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Dein Zuhause. Neu gedacht. · Room Studio"
+    />
+    <meta
+      property="og:description"
+      content="Scanne deine Räume mit dem iPhone. Gestalte sie auf dem Mac. Entdecke Room Studio in einer interaktiven 3D-Wohnung."
+    />
+    <meta
+      property="og:image"
+      content="https://sponsoredbypuma.github.io/room-studio-website/assets/images/social-preview.png"
+    />
+    <title>Dein Zuhause. Neu gedacht. · Room Studio</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/app-icon.svg" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <noscript><link rel="stylesheet" href="assets/no-script.css" /></noscript>
+    <script type="module" src="assets/js/site.js"></script>
+    <script type="module" src="assets/js/story.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Zum Inhalt</a>
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Hauptnavigation">
+        <a href="index.html" class="brand" aria-label="Room Studio – Startseite"
+          ><img
+            src="assets/images/app-icon.svg"
+            width="30"
+            height="30"
+            alt=""
+          /><span
+            >room<span class="brand-light">studio</span
+            ><span class="brand-dot">.</span></span
+          ></a
+        ><button
+          class="menu-toggle"
+          data-menu
+          aria-expanded="false"
+          aria-controls="main-navigation"
+          aria-label="Menü öffnen oder schließen"
+        >
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="main-navigation">
+          <a href="index.html" aria-current="page">Überblick</a
+          ><a href="funktionen.html">Funktionen</a
+          ><a href="produkte.html">Produkte</a><a href="about.html">Über uns</a>
+        </div>
+        <div class="nav-actions">
+          <!-- LANGUAGE_SWITCH -->
+          <a class="button button-small nav-cta" href="produkte.html"
+            >Apps entdecken <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section
+        class="story"
+        id="entdecken"
+        aria-label="Room Studio interaktiv entdecken"
+      >
+        <div class="story-sticky">
+          <div class="hero-heading" data-hero>
+            <p class="eyebrow">
+              <span class="status-dot"></span> FÜR IPHONE &amp; MAC
+            </p>
+            <h1>Dein Zuhause.<br /><span>Neu gedacht.</span></h1>
+            <p>Ein Raum. Unendlich viele Möglichkeiten.</p>
+          </div>
+          <div class="scene-shell" id="scene-shell">
+            <img
+              class="scene-fallback"
+              src="assets/images/apartment.svg"
+              alt="Offene 3D-Modellwohnung mit Wohnzimmer, Schlafzimmer und Arbeitsbereich"
+              width="1200"
+              height="800"
+            /><canvas
+              id="apartment"
+              aria-label="Beim Scrollen dreht sich eine Modellwohnung. Möbel werden hinzugefügt, Räume verbunden und Materialien geändert, bevor die Kamera auf Augenhöhe wechselt."
+              role="img"
+            ></canvas>
+          </div>
+          <div class="scene-tag" data-hero>
+            <span class="tiny-cross">+</span
+            ><span>Deine nächste Idee<br /><strong>beginnt hier.</strong></span>
+          </div>
+          <div class="scene-note" data-hero>
+            <span class="status-dot"></span> EIN ZUHAUSE. GANZ DEINS.
+          </div>
+          <div class="story-copy" data-step="1">
+            <p class="eyebrow">01 / EINRICHTEN</p>
+            <h2>Neue Lieblingsstücke.<br /><em>Am richtigen Platz.</em></h2>
+            <p>
+              Scanne dein Möbelstück mit dem iPhone. Gib ihm auf dem Mac einen
+              neuen Platz. Verschieben, drehen, ausprobieren – bis es sich
+              richtig anfühlt.
+            </p>
+            <span class="feature-chip"
+              ><span aria-hidden="true">＋</span> Platz für deine Ideen</span
+            >
+          </div>
+          <div class="story-copy" data-step="2">
+            <p class="eyebrow">02 / RÄUME VERBINDEN</p>
+            <h2>Aus deinen Räumen<br /><em>wird dein Zuhause.</em></h2>
+            <p>
+              Verbinde einzelne Scans an Türen und Durchgängen. So wird aus
+              vielen Perspektiven eine ganze Wohnung.
+            </p>
+            <span class="feature-chip"
+              ><span aria-hidden="true">⌘</span> Alles fügt sich zusammen</span
+            >
+          </div>
+          <div class="story-copy" data-step="3">
+            <p class="eyebrow">03 / MATERIALIEN ENTDECKEN</p>
+            <h2>Ein anderer Ton.<br /><em>Ein neues Gefühl.</em></h2>
+            <p>
+              Salbeigrün an der Wand. Helle Eiche unter den Füßen. Entdecke, wie
+              Farben und Böden deinen Raum verändern.
+            </p>
+            <div class="material-options" aria-label="Materialvorschauen">
+              <button
+                class="swatch active"
+                data-palette="0"
+                aria-label="Salbei und Eiche"
+                aria-pressed="true"
+                style="--swatch: #7c8c6f"
+              ></button
+              ><button
+                class="swatch"
+                data-palette="1"
+                aria-label="Terrakotta und Nussbaum"
+                aria-pressed="false"
+                style="--swatch: #b97960"
+              ></button
+              ><button
+                class="swatch"
+                data-palette="2"
+                aria-label="Sand und heller Boden"
+                aria-pressed="false"
+                style="--swatch: #c6bba8"
+              ></button
+              ><span data-palette-label>Salbei &amp; Eiche</span>
+            </div>
+          </div>
+          <div class="story-copy walk-copy" data-step="4">
+            <p class="eyebrow">04 / BEGEHEN</p>
+            <h2>Du hast es geplant.<br /><em>Jetzt geh hinein.</em></h2>
+            <p>
+              Von der großen Idee bis zum Gefühl, mittendrin zu sein. Erlebe
+              deine Einrichtung aus einer ganz neuen Perspektive.
+            </p>
+            <span class="feature-chip"
+              ><span aria-hidden="true">↗</span> Willkommen auf Augenhöhe</span
+            >
+          </div>
+          <div class="story-bottom">
+            <a class="scroll-cue" href="#story-details"
+              >Scrollen. Staunen. Gestalten.
+              <span aria-hidden="true">↓</span></a
+            >
+            <div class="chapter-nav" aria-label="Animationskapitel">
+              <button
+                data-chapter="0"
+                aria-label="Übersicht"
+                aria-current="step"
+              >
+                01</button
+              ><button data-chapter="1" aria-label="Möbel hinzufügen">02</button
+              ><button data-chapter="2" aria-label="Räume verbinden">03</button
+              ><button data-chapter="3" aria-label="Materialien ändern">
+                04</button
+              ><button data-chapter="4" aria-label="Begehung">05</button
+              ><span class="chapter-line"
+                ><span id="story-progress"></span
+              ></span>
+            </div>
+            <button
+              class="motion-toggle"
+              id="motion-toggle"
+              aria-pressed="false"
+              aria-label="Animation reduzieren"
+            >
+              Bewegung reduzieren <span aria-hidden="true">Ⅱ</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="intro-section section-shell" id="story-details">
+        <p class="eyebrow" data-reveal>
+          VON DER WIRKLICHKEIT IN DEINE MÖGLICHKEITEN
+        </p>
+        <h2 data-reveal>
+          Erst erfassen.<br />Dann <span class="serif-word">entfalten.</span>
+        </h2>
+        <div class="intro-columns">
+          <p data-reveal>
+            Dein Zuhause steckt voller Ideen. Room Studio gibt ihnen Raum – vom
+            ersten Scan bis zum letzten Lieblingsstück.
+          </p>
+          <p class="muted" data-reveal>
+            Auf dem iPhone festhalten. Auf dem Mac weiterdenken. Mit deinen
+            echten Räumen, deinen eigenen Möbeln und ganz viel Platz zum
+            Ausprobieren.
+          </p>
+        </div>
+        <a class="text-link" href="funktionen.html"
+          >Alle Funktionen kennenlernen <span aria-hidden="true">↗</span></a
+        >
+      </section>
+      <section class="highlights section-shell" aria-label="Highlights">
+        <article class="highlight-card" data-reveal>
+          <div class="line-icon" aria-hidden="true">⌑</div>
+          <p class="eyebrow">DEIN IPHONE SIEHT MEHR</p>
+          <h3>Realer Raum.<br />Digitaler Anfang.</h3>
+          <p>
+            Räume mit LiDAR erfassen. Möbel mit Object Capture aufnehmen. Dein
+            Zuhause wird zur Grundlage deiner Ideen.
+          </p>
+          <a
+            href="funktionen.html#erfassen"
+            class="circle-link"
+            aria-label="Mehr über das Erfassen"
+            >↗</a
+          >
+        </article>
+        <article class="highlight-card green-card" data-reveal>
+          <div class="line-icon" aria-hidden="true">⌘</div>
+          <p class="eyebrow">DEIN MAC DENKT WEITER</p>
+          <h3>Große Ideen.<br />Bis ins kleine Detail.</h3>
+          <p>
+            Einrichten, Materialien entdecken und Varianten vergleichen. Alles
+            auf einer großzügigen Arbeitsfläche.
+          </p>
+          <a
+            href="funktionen.html#gestalten"
+            class="circle-link"
+            aria-label="Mehr über das Gestalten"
+            >↗</a
+          >
+        </article>
+        <article class="highlight-card" data-reveal>
+          <div class="line-icon" aria-hidden="true">↗</div>
+          <p class="eyebrow">DEINE PLÄNE WERDEN SICHTBAR</p>
+          <h3>Zum Erleben.<br />Und zum Teilen.</h3>
+          <p>
+            Begehe deine Wohnung. Exportiere einen Grundriss oder ein
+            rotierendes GIF. Mach deine Idee sichtbar.
+          </p>
+          <a
+            href="funktionen.html#erleben"
+            class="circle-link"
+            aria-label="Mehr über Begehung und Export"
+            >↗</a
+          >
+        </article>
+      </section>
+      <section class="closing section-shell" data-reveal>
+        <img
+          src="assets/images/app-icon.svg"
+          width="76"
+          height="76"
+          alt="Room Studio Platzhalter-App-Icon"
+        />
+        <p class="eyebrow">ZWEI APPS. EIN ZUHAUSE.</p>
+        <h2>Raum für deinen<br />nächsten Anfang.</h2>
+        <a href="produkte.html" class="button"
+          >Room Studio entdecken <span aria-hidden="true">↗</span></a
+        ><span class="availability">Für iPhone &amp; Mac · In Entwicklung</span>
+      </section>
+      <section class="section-shell feature-section">
+        <p class="eyebrow">AUCH OHNE RAUMSCAN</p>
+        <h2>Dein Plan kann auf dem Mac beginnen.</h2>
+        <p>Zeichne deinen Grundriss mit mehreren Stockwerken und Treppen, nutze Raumvorlagen oder importiere eine PDF-/Bildvorlage. Richte mit 100 Standardmöbeln und eigenen USDZ-Modellen ein, auf Wunsch mit Vorschlägen der lokalen KI. Plane in 2D und 3D, halte Notizen fest und teile Grundrisse, Begehungsfotos oder GIFs.</p>
+        <a class="text-link" href="funktionen.html">Alle Funktionen entdecken ↗</a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand" href="index.html"
+          >room<span class="brand-light">studio</span
+          ><span class="brand-dot">.</span></a
+        >
+        <p>Ein neuer Blick auf dein Zuhause.</p>
+        <a href="produkte.html"
+          >Für iPhone &amp; Mac <span aria-hidden="true">↗</span></a
+        >
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Room Studio</span>
+        <nav aria-label="Weitere Informationen">
+          <a href="support.html">Support</a
+          ><a href="datenschutz.html">Datenschutz</a
+          ><a href="impressum.html">Impressum</a
+          ><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
+        </nav>
+        <span>Mit Raum für Ideen.</span>
+      </div>
+    </footer>
+    <dialog id="availability-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" data-close aria-label="Schließen">×</button
+      ><img
+        src="assets/images/app-icon.svg"
+        width="72"
+        height="72"
+        alt="Room Studio App-Icon"
+      />
+      <p class="eyebrow">BALD IN DEINEN HÄNDEN</p>
+      <h2 id="dialog-title">
+        Ein Zuhause auf deinem <span data-platform>Mac</span>.
+      </h2>
+      <p>
+        Room Studio ist in Entwicklung. Sobald die App verfügbar ist, führt dich
+        dieses Icon direkt zum App Store.
+      </p>
+      <a href="support.html" class="text-link"
+        >Mehr erfahren <span aria-hidden="true">↗</span></a
+      >
+    </dialog>
+  </body>
+</html>

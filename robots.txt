@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sponsoredbypuma.github.io/room-studio-website/sitemap.xml

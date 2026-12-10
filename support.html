@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Hilfe zu Room Studio: Geräte, Scans, Dateiaustausch, Begehung und Kontakt."
+    />
+    <meta name="theme-color" content="#f7f7f2" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Support & Kontakt · Room Studio" />
+    <meta
+      property="og:description"
+      content="Hilfe zu Room Studio: Geräte, Scans, Dateiaustausch, Begehung und Kontakt."
+    />
+    <meta
+      property="og:image"
+      content="https://sponsoredbypuma.github.io/room-studio-website/assets/images/social-preview.png"
+    />
+    <title>Support & Kontakt · Room Studio</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/app-icon.svg" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <noscript><link rel="stylesheet" href="assets/no-script.css" /></noscript>
+    <script type="module" src="assets/js/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Zum Inhalt</a>
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Hauptnavigation">
+        <a href="index.html" class="brand" aria-label="Room Studio – Startseite"
+          ><img
+            src="assets/images/app-icon.svg"
+            width="30"
+            height="30"
+            alt=""
+          /><span
+            >room<span class="brand-light">studio</span
+            ><span class="brand-dot">.</span></span
+          ></a
+        ><button
+          class="menu-toggle"
+          data-menu
+          aria-expanded="false"
+          aria-controls="main-navigation"
+          aria-label="Menü öffnen oder schließen"
+        >
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="main-navigation">
+          <a href="index.html">Überblick</a
+          ><a href="funktionen.html">Funktionen</a
+          ><a href="produkte.html">Produkte</a><a href="about.html">Über uns</a>
+        </div>
+        <div class="nav-actions">
+          <!-- LANGUAGE_SWITCH -->
+          <a class="button button-small nav-cta" href="produkte.html"
+            >Apps entdecken <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="page-hero section-shell">
+        <p class="eyebrow">WIR GEBEN DIR ORIENTIERUNG</p>
+        <h1>Ein bisschen Hilfe.<br /><span>Viel mehr Raum.</span></h1>
+        <p>Hilfe für Room Studio auf iPhone und Mac.</p>
+        <nav class="legal-shortcuts" aria-label="Supportbereiche">
+          <a href="#iphone">iPhone</a><a href="#mac">Mac</a>
+          <a href="#daten-loeschen">Daten löschen</a><a href="#kontakt">Kontakt</a>
+        </nav>
+      </section>
+      <div class="support-layout section-shell">
+        <section class="faq" aria-label="Häufige Fragen">
+          <details open>
+            <summary>Welche Geräte brauche ich?</summary>
+            <p>
+              Die aktuellen Apps setzen iOS 26.2 und macOS 26.2 voraus.
+              Raumscans brauchen ein unterstütztes iPhone mit LiDAR. Die
+              Verfügbarkeit von Object Capture wird auf deinem Gerät geprüft.
+            </p>
+          </details>
+          <details>
+            <summary>Wie kommen meine Räume auf den Mac?</summary>
+            <p>
+              Exportiere dein Projekt als .roomstudio-Datei und öffne es auf dem
+              Mac, zum Beispiel nach einer Übertragung per AirDrop. Möbel werden
+              als .roomobject geteilt oder mit „An Mac senden“ direkt ins
+              Mac-Inventar übertragen. Originalaufnahmen sendest du nach
+              QR-Kopplung ebenfalls lokal; die Modellerstellung erfolgt am Mac.
+            </p>
+          </details>
+          <details>
+            <summary>Brauche ich ein Konto oder eine Cloud?</summary>
+            <p>
+              Die aktuelle Architektur verwendet lokale Dateien und benötigt
+              kein Room-Studio-Konto. Die direkte Verbindung zwischen iPhone und
+              Mac läuft im lokalen Netzwerk. Eine automatische
+              Cloud-Synchronisation ist nicht Bestandteil der Apps.
+            </p>
+          </details>
+          <details id="iphone">
+            <summary>Warum startet mein Raumscan nicht?</summary>
+            <p>
+              Prüfe die Unterstützung deines Geräts und erlaube den
+              Kamerazugriff in den iOS-Einstellungen. Ohne LiDAR ist kein
+              RoomPlan-Raumscan möglich. Bei fehlenden Kompassdaten kannst du
+              ohne Nordreferenz scannen.
+            </p>
+          </details>
+          <details>
+            <summary>Wie funktioniert die Begehung?</summary>
+            <p>
+              Wähle auf dem Mac „Begehung starten“. WASD bewegt dich auf
+              Augenhöhe, Maus oder Trackpad ändern die Blickrichtung. Für
+              mehrere Räume stellst du die Wohnung zusammen und wählst
+              „Einrichten“. Mit F kehrst du zur Gesamtansicht zurück.
+            </p>
+          </details>
+          <details id="mac">
+            <summary>Kann ich ohne LiDAR-iPhone planen?</summary>
+            <p>Ja. Auf dem Mac kannst du im Projektassistenten ohne Vorlage zeichnen, Raumvorlagen verwenden oder einen PDF-/Bildgrundriss nachzeichnen. Mehrere Stockwerke verbindest du mit Treppen. Standardmöbel und importierte USDZ-Modelle ergänzen dein Inventar.</p>
+          </details>
+          <details>
+            <summary>Welche Funktionen benötigen Apple Intelligence?</summary>
+            <p>Die optionale Grundrissanalyse und die KI-Einrichtung einzelner Räume benötigen ein verfügbares lokales Apple-Intelligence-Modell. Manuelles Zeichnen, Einrichten und der Raumcheck funktionieren ohne Modell. Die Bildanalyse für Foto-Objekte benötigt außerdem macOS 27 und einen mit dem passenden SDK gebauten App-Stand. Sie ist unter macOS 26 gesperrt; die Bildähnlichkeit muss noch praktisch validiert werden.</p>
+          </details>
+          <details>
+            <summary>Wie genau sind Planung und Licht?</summary>
+            <p>Prüfe Scanmaße und kalibriere gezeichnete Grundrisse mit einer bekannten
+              Wandlänge oder Raumfläche. Einrasten meldet keine Möbelüberschneidungen;
+              die Begehung prüft dagegen Laufhindernisse. Sonnenlicht ist eine
+              Näherung, Präsentationslicht freie Gestaltung. PDF-Exporte haben keinen
+              zugesicherten Druckmaßstab wie 1:100; nutze Maße und Maßstabsbalken.</p>
+          </details>
+          <details id="daten-loeschen" open>
+            <summary>Wie lösche ich meine Daten?</summary>
+            <p>
+              Entferne Projekte und Inventar in der jeweiligen Bibliothek. Das
+              Löschen eines Inventarobjekts entfernt auch seine Platzierungen
+              aus allen Projekten und Einrichtungen. Das Löschen eines Projekts
+              erhält dein Inventar. Die Dateiverwaltung zeigt ungenutzte Dateien und bietet eine
+              Bereinigung an. Selbst angelegte Exporte und Kopien auf anderen
+              Geräten musst du dort separat löschen.
+            </p>
+          </details>
+          <details>
+            <summary>Wo kann ich die Apps herunterladen?</summary>
+            <p>
+              Room Studio ist noch in Entwicklung. Sobald die Apps
+              veröffentlicht sind, findest du die App-Store-Links auf der
+              <a href="produkte.html">Produktseite</a>.
+            </p>
+          </details>
+        </section>
+        <aside class="contact-card" id="kontakt">
+          <p class="eyebrow">DIREKTER KONTAKT</p>
+          <h2>Noch eine Frage?</h2>
+          <p>
+            Beschreibe dein Anliegen und nenne die App-Version, dein Gerät und
+            das Betriebssystem. Bitte sende keine privaten Raumscans, wenn sie
+            für dein Anliegen nicht nötig sind.
+          </p>
+          <!-- RELEASE-PROVIDER: supportEmail in website/provider.json ergänzen. -->
+          <p class="placeholder" data-provider="supportEmail">
+            [Support-E-Mail folgt vor Veröffentlichung]
+          </p>
+          <p>Datenschutzanfragen kannst du an denselben Kontakt richten.
+            Mehr zu gespeicherten Daten und deinen Rechten findest du im
+            <a href="datenschutz.html">Datenschutz</a>.</p>
+          <span class="small-note"
+            >Der persönliche Kontakt wird zum öffentlichen App-Release
+            ergänzt.</span
+          >
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand" href="index.html"
+          >room<span class="brand-light">studio</span
+          ><span class="brand-dot">.</span></a
+        >
+        <p>Ein neuer Blick auf dein Zuhause.</p>
+        <a href="produkte.html"
+          >Für iPhone &amp; Mac <span aria-hidden="true">↗</span></a
+        >
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Room Studio</span>
+        <nav aria-label="Weitere Informationen">
+          <a href="support.html">Support</a
+          ><a href="datenschutz.html">Datenschutz</a
+          ><a href="impressum.html">Impressum</a
+          ><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
+        </nav>
+        <span>Mit Raum für Ideen.</span>
+      </div>
+    </footer>
+    <dialog id="availability-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" data-close aria-label="Schließen">×</button
+      ><img
+        src="assets/images/app-icon.svg"
+        width="72"
+        height="72"
+        alt="Room Studio App-Icon"
+      />
+      <p class="eyebrow">BALD IN DEINEN HÄNDEN</p>
+      <h2 id="dialog-title">
+        Ein Zuhause auf deinem <span data-platform>Mac</span>.
+      </h2>
+      <p>
+        Room Studio ist in Entwicklung. Sobald die App verfügbar ist, führt dich
+        dieses Icon direkt zum App Store.
+      </p>
+      <a href="support.html" class="text-link"
+        >Mehr erfahren <span aria-hidden="true">↗</span></a
+      >
+    </dialog>
+  </body>
+</html>

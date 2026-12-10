@@ -1,0 +1,73 @@
+/* Content and navigation remain available when scripts are disabled. */
+.story {
+  height: auto;
+}
+.story-sticky {
+  position: relative;
+  height: auto;
+  min-height: 0;
+  padding: 480px 24px 40px;
+  overflow: visible;
+}
+.hero-heading {
+  top: 40px;
+}
+.hero-heading h1 {
+  font-size: 60px;
+}
+.scene-shell {
+  top: 235px;
+  height: 260px;
+  bottom: auto;
+}
+.story-copy {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  max-width: 620px;
+  margin: 55px auto;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.story-bottom,
+.scene-tag,
+.scene-note,
+.material-options {
+  display: none;
+}
+@media (max-width: 700px) {
+  .site-header {
+    height: auto;
+    position: relative;
+  }
+  .nav-shell {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 15px;
+  }
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+    order: 4;
+    position: static;
+    box-shadow: none;
+    gap: 15px;
+    width: 100%;
+    padding: 0;
+    border: 0;
+  }
+  .nav-links a {
+    font-size: 12px;
+    padding: 12px 0;
+  }
+  .nav-links [aria-current]:after {
+    display: none;
+  }
+  .menu-toggle {
+    display: none;
+  }
+  .hero-heading h1 {
+    font-size: 52px;
+  }
+}
