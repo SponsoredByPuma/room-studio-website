@@ -840,23 +840,6 @@ h3 {
   align-items: flex-end;
   justify-content: center;
 }
-.portrait-shape {
-  width: 190px;
-  height: 180px;
-  border-radius: 90px 90px 0 0;
-  background: #b6c0a7;
-  position: relative;
-}
-.portrait-shape:before {
-  content: "";
-  width: 100px;
-  height: 100px;
-  border-radius: 50%;
-  background: #b6c0a7;
-  position: absolute;
-  top: -125px;
-  left: 45px;
-}
 .team-portrait > span {
   position: absolute;
   left: 20px;
