@@ -97,8 +97,11 @@ test("language switching and English legal pages work without JavaScript", async
   await page.goto(baseURL + "/room-studio-website/produkte.html");
   await page.getByRole("link", { name: "English", exact: true }).click();
   await expect(page).toHaveURL(/\/room-studio-website\/en\/produkte.html$/);
-  await page.locator(".product-icon").first().click();
-  await expect(page.getByText("Good rooms take a little time.")).toBeInViewport();
+  await expect(page.locator(".product-icon").first()).toHaveAttribute(
+    "href",
+    "https://apps.apple.com/app/id6818770827",
+  );
+  await expect(page.getByText("Ready for your home.")).toBeVisible();
   for (const name of ["Privacy", "Legal notice", "Terms of use", "Support"]) {
     await page.locator("footer").getByRole("link", { name, exact: true }).click();
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
