@@ -178,21 +178,18 @@ test("every page fits the viewport and every local asset loads", async ({
   expect(missing).toEqual([]);
 });
 
-test("product placeholders explain availability and restore focus after Escape", async ({
-  page,
-}) => {
+test("product icons and buttons link to the App Store", async ({ page }) => {
   await page.goto("/produkte.html");
-  for (const platform of ["ios", "mac"]) {
-    const icon = page.locator(`.product-icon[data-product="${platform}"]`);
-    await icon.click();
-    await expect(page.getByRole("dialog")).toBeVisible();
-    await expect(page.getByRole("dialog")).toContainText(
-      platform === "ios" ? "iPhone" : "Mac",
-    );
-    await page.keyboard.press("Escape");
-    await expect(page.getByRole("dialog")).not.toBeVisible();
-    await expect(icon).toBeFocused();
+  const ids = { ios: "id6818770827", mac: "id6818773609" };
+  for (const [platform, id] of Object.entries(ids)) {
+    for (const link of await page.locator(`[data-product="${platform}"]`).all()) {
+      await expect(link).toHaveAttribute(
+        "href",
+        `https://apps.apple.com/app/${id}`,
+      );
+    }
   }
+  await expect(page.locator("#availability-dialog")).toHaveCount(0);
 });
 
 test("support questions and navigation work with keyboard", async ({
@@ -240,11 +237,11 @@ test("no JavaScript still exposes feature descriptions and product fallback", as
     }),
   ).toBeVisible();
   await page.goto(baseURL + "/produkte.html");
-  await page.locator(".product-icon").first().click();
-  await expect(page).toHaveURL(/#verfuegbarkeit$/);
-  await expect(
-    page.getByText("Gute Räume brauchen etwas Zeit."),
-  ).toBeInViewport();
+  await expect(page.locator(".product-icon").first()).toHaveAttribute(
+    "href",
+    /^https:\/\/apps\.apple\.com\/app\/id\d+$/,
+  );
+  await expect(page.getByText("Bereit für dein Zuhause.")).toBeVisible();
   for (const path of ["support.html", "datenschutz.html", "impressum.html", "nutzungsbedingungen.html"]) {
     await page.goto(baseURL + "/room-studio-website/" + path);
     await expect(page.locator("main h1")).toBeVisible();

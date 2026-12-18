@@ -56,7 +56,7 @@ test("language links keep the current page and section and navigation keeps the 
   }
 });
 
-test("English interactive labels and product dialogs stay in English", async ({ page }) => {
+test("English interactive labels and product links stay in English", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/en/index.html");
   await expect(page.locator("#scene-shell")).toHaveClass(/ready/);
@@ -67,11 +67,10 @@ test("English interactive labels and product dialogs stay in English", async ({ 
   await page.getByRole("button", { name: "Reduce motion", exact: true }).click();
   await expect(page.getByRole("button", { name: "Enable animation", exact: true })).toBeVisible();
   await page.goto("/en/produkte.html");
-  await page.locator('.product-icon[data-product="ios"]').click();
-  await expect(page.getByRole("dialog")).toContainText("A home on your iPhone");
-  await expect(page.getByRole("dialog")).toContainText("Room Studio is in development.");
-  await page.getByRole("button", { name: "Close", exact: true }).click();
-  await expect(page.locator('.product-icon[data-product="ios"]')).toBeFocused();
+  await expect(
+    page.getByRole("link", { name: "Room Studio for iPhone on the App Store" }),
+  ).toHaveAttribute("href", "https://apps.apple.com/app/id6818770827");
+  await expect(page.getByText("Ready for your home.")).toBeVisible();
 });
 
 test("language control fits narrow screens and remains outside the mobile menu", async ({ page }) => {

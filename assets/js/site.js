@@ -30,32 +30,13 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-const dialog = document.querySelector("#availability-dialog");
-let dialogTrigger;
 document.querySelectorAll("[data-product]").forEach((link) => {
-  const platform = link.dataset.product;
   const url =
-    platform === "ios" ? siteConfig.iosStoreURL : siteConfig.macStoreURL;
-  if (url && /^https:\/\/apps\.apple\.com\//.test(url)) {
-    link.href = url;
-  } else {
-    link.addEventListener("click", (event) => {
-      if (!dialog) return;
-      event.preventDefault();
-      dialogTrigger = link;
-      dialog.querySelector("[data-platform]").textContent =
-        platform === "ios" ? "iPhone" : "Mac";
-      dialog.showModal();
-    });
-  }
+    link.dataset.product === "ios"
+      ? siteConfig.iosStoreURL
+      : siteConfig.macStoreURL;
+  if (url && /^https:\/\/apps\.apple\.com\//.test(url)) link.href = url;
 });
-dialog
-  ?.querySelector("[data-close]")
-  ?.addEventListener("click", () => dialog.close());
-dialog?.addEventListener("click", (event) => {
-  if (event.target === dialog) dialog.close();
-});
-dialog?.addEventListener("close", () => dialogTrigger?.focus());
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 if ("IntersectionObserver" in window && !reducedMotion.matches) {
